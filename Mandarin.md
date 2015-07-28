@@ -1,0 +1,44 @@
+## Lexical Entries
+### Lemma
+Three fields: `simplified`, `traditional` and `pinyin`
+
+### Part of Speech
+A first list of Mandarin parts of speech could be the following:
+
+1. **Noun**
+  1. **Common Noun**
+  1. Proper Noun
+  1. **Noun of Locality**
+  1. Location Noun
+  1. **Temporal Noun**
+1. **Pronoun**
+1. **Verb**
+1. **Adjective**
+1. **Adverb**
+1. **Measure word**
+1. **Conjunction**
+1. **Preposition**
+1. Particle
+1. Interjection
+1. Number word
+1. Onomatopoeia
+
+### Syntactico-lexical Categories
+For disyllabic lexemes:
+
+1. Juxtapositional type
+  1. synonymous (all pos, depend 2 or 4 chars)
+    1. regular
+      - reversed form (AB <=> BA) for some
+    1. abbreviated (≠ ordinary disyllabic abbreviation)
+      - disyllabic combinatory form (A*B* <=> AA'BB')
+    1. agglutinated
+  1. hyponymous (2|3|4)
+  1. antonymous (2|3|4|2n)
+  1. sequential (2|4)
+  1. quantifying (2)
+  1. phoneasthetic (2)
+1. Modificational type
+1. Governmental type
+1. Predicational type
+1. Complemental type
