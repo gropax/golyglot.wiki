@@ -28,6 +28,8 @@ A reduced list can be (where the most important are bolded):
 1. Onomatopoeia
 
 ### Syntactico-lexical Categories
+This traits is used to characterize the relationship that exist between the constituents of a complexe lexeme. This concerns only lexemes from 2 to 4 characters long.
+
 For disyllabic lexemes:
 
 1. Juxtapositional type
