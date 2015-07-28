@@ -61,6 +61,6 @@ For complexe lexemes (2-4 characters):
   1. quantifying (2)
   1. phoneasthetic (2)
 1. Modificational type
-1. Governmental type
+1. Governmental type (?should be separable)
 1. Predicational type
-1. Complemental type
+1. Complemental type (?may take a 得/不 infix)
