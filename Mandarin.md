@@ -41,7 +41,12 @@ This traits is used to differentiate lexical entries of different structure. A l
 ### Syntactico-lexical Categories
 This traits is used to characterize the relationship that exist between the constituents of a complexe lexeme. This concerns only lexemes from 2 to 4 characters long.
 
-For disyllabic lexemes:
+For monosyllabic lexeme:
+
+1. Bound root
+1. Free root
+
+For complexe lexemes (2-4 characters):
 
 1. Juxtapositional type
   1. synonymous (all pos, depend 2 or 4 chars)
