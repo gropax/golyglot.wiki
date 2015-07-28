@@ -1,8 +1,11 @@
-## Lexical Entries
+## Lexical Entry
 ### Lemma
+A lexical entry owns one lemma, which represent its standard form. In chinese, there is very few flexion: graphical (他-她), other...?
+
 Three fields: `simplified`, `traditional` and `pinyin`
 
 ### Part of Speech
+A complete list of Mandarin parts of speech can be found [here](http://resources.allsetlearning.com/chinese/grammar/Parts_of_speech_list).
 A first list of Mandarin parts of speech could be the following:
 
 1. **Noun**
