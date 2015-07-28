@@ -72,6 +72,7 @@ For complexe lexemes (2-4 characters):
 3. For each of the `CompositionRelation`, the user can manually select the `LexicalEntry` object corresponding to its `text`.
 
 ### New actions
-For a lexical entry `开玩笑`
+For a lexical entry `开玩笑`:
+
 1. `POST /cmn/lexical_entries/123/components` with param `components: "开 玩笑"` should changed it to composite lexical entry.
 2. `PUT /cmn/lexical_entries/123/components/1` with param `component_id: 456` should specify a real `LexicalEntry` for the composition relation.
