@@ -6,7 +6,8 @@ Three fields: `simplified`, `traditional` and `pinyin`
 
 ### Part of Speech
 A complete list of Mandarin parts of speech can be found [here](http://resources.allsetlearning.com/chinese/grammar/Parts_of_speech_list).
-A first list of Mandarin parts of speech could be the following:
+
+A reduced list can be (where the most important are bolded):
 
 1. **Noun**
   1. **Common Noun**
