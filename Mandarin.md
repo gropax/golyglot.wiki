@@ -76,3 +76,12 @@ For a lexical entry `开玩笑`:
 
 1. `POST /cmn/lexical_entries/123/components` with param `components: "开 玩笑"` should changed it to composite lexical entry.
 2. `PUT /cmn/lexical_entries/123/components/1` with param `component_id: 456` should specify a real `LexicalEntry` for the composition relation.
+
+### New view
+The view of lexical entry should be modify to contain:
+
+- components (in the case of a composite lexical entry)
+- button & form to post the components string definition
+
+### Notes
+1. Posting a component string without spaces (thus defining an atomic entry) should change the lexical entry back to an `AtomicLexicalEntry`.
