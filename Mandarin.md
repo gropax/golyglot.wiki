@@ -64,3 +64,14 @@ For complexe lexemes (2-4 characters):
 1. Governmental type (?should be separable)
 1. Predicational type
 1. Complemental type (?may take a 得/不 infix)
+
+## Composition
+### Workflow
+1. The user create a new AtomicLexicalEntry using the regular way, by specifying its representations.
+2. The user split the main representation string into smaller ones defining components. This will change the type of the lexical entry to CompositeLexicalEntry, and build the right `CompositionRelation` filling its `text` field with the component text representation.
+3. For each of the `CompositionRelation`, the user can manually select the `LexicalEntry` object corresponding to its `text`.
+
+### New actions
+For a lexical entry `开玩笑`
+1. `POST /cmn/lexical_entries/123/components` with param `components: "开 玩笑"` should changed it to composite lexical entry.
+2. `PUT /cmn/lexical_entries/123/components/1` with param `component_id: 456` should specify a real `LexicalEntry` for the composition relation.
