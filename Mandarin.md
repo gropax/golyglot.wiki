@@ -27,6 +27,17 @@ A reduced list can be (where the most important are bolded):
 1. Number word
 1. Onomatopoeia
 
+### Type
+This traits is used to differentiate lexical entries of different structure. A list could be:
+
+1. Bound root
+1. Word
+1. Idiom
+1. Saying
+1. Institutionalized utterance
+1. Sentence frame
+1. Text frame
+
 ### Syntactico-lexical Categories
 This traits is used to characterize the relationship that exist between the constituents of a complexe lexeme. This concerns only lexemes from 2 to 4 characters long.
 
